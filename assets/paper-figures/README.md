@@ -1,0 +1,1 @@
+Place one verified, genuinely representative figure from each source paper here. Update data/publications.json with figure path, figure_caption, figure_status, source and licence. Do not use synthetic illustrations.

@@ -1,0 +1,136 @@
+[
+  {
+    "period": "2026–2028",
+    "role": "Lead PI",
+    "title": "Royal Society International Exchange — Learning plasma physics fluid closures with machine learning",
+    "summary": "This international collaboration investigates how machine learning can infer fluid closure relations from kinetic plasma descriptions. The aim is to connect high-fidelity kinetic information to reduced fluid models, improving their physical fidelity while keeping them practical for large-scale plasma simulations.",
+    "url": "https://www.seresearch.qmul.ac.uk/cfp/people/ecamporeale",
+    "amount": "£12,000"
+  },
+  {
+    "period": "2025–2026",
+    "role": "Lead PI",
+    "title": "NASA — Third Conference on Machine Learning in Heliophysics",
+    "summary": "Support for the third Machine Learning in Heliophysics conference, bringing together heliophysicists, computational scientists and machine-learning researchers. The meeting promoted exchange of methods, reproducible benchmarks and collaborations across solar and geospace applications.",
+    "url": "https://ml-helio.github.io/",
+    "amount": "$60k"
+  },
+  {
+    "period": "2024–2025",
+    "role": "Lead PI",
+    "title": "NASA Heliophysics Citizen Science — Machine Learning Competition for Solar-Wind Prediction",
+    "summary": "This NASA Heliophysics Citizen Science award supports a community machine-learning competition for solar-wind prediction. A major outcome is the FDL BenchLab Solar Wind Prediction 2026 competition, organised with collaborators at Queen Mary University of London, the University of Colorado Boulder and Trillium Technologies. BenchLab assesses 72-hour solar-wind speed forecasts against future, unseen observations from the ACE spacecraft, using a live evaluation system and public leaderboard. The approach enables transparent comparisons between competing methods under operationally realistic conditions and encourages reproducible, community-driven advances in forecasting.",
+    "url": "https://science.nasa.gov/get-involved/citizen-science/newly-selected-citizen-science-proposals-a-peek-at-whats-next/",
+    "additional_links": [
+      {
+        "title": "BenchLab competition",
+        "url": "https://fdl.ai/benchlab-solar-wind-prediction-2026"
+      },
+      {
+        "title": "Live leaderboard",
+        "url": "https://benchlab.live/leaderboard"
+      }
+    ],
+    "amount": "$280k"
+  },
+  {
+    "period": "2022–2024",
+    "role": "Lead PI",
+    "title": "NASA SWO2R — Probabilistic forecast of Dst for thermospheric models",
+    "summary": "The project developed probabilistic forecasts of the disturbance storm time (Dst) index for use in upper-atmosphere and thermospheric modelling. It explored machine-learning approaches to multi-hour-ahead geomagnetic predictions, with particular attention to forecast quality and the representation of uncertainty.",
+    "url": "https://doi.org/10.1029/2022SW003286",
+    "amount": "$500k"
+  },
+  {
+    "period": "2020–2023",
+    "role": "Lead PI",
+    "title": "NSF/NASA SWQU — Ensemble Learning for Accurate and Reliable Uncertainty Quantification",
+    "summary": "Space Weather with Quantified Uncertainty (SWQU) developed a general framework combining physics-based numerical models and machine-learning surrogates for better-calibrated space-weather forecasts. Its research integrated sensitivity analysis, model calibration and ensemble forecasting, with demonstrators spanning the solar wind, radiation belts and geomagnetic conditions.",
+    "url": "https://ml-space-weather.github.io/",
+    "amount": "$2.9M"
+  },
+  {
+    "period": "2019–2020",
+    "role": "Lead PI",
+    "title": "NASA — Machine Learning in Heliophysics conference",
+    "summary": "The first Machine Learning in Heliophysics conference helped establish an interdisciplinary community connecting space physics with modern data-science methods. The meeting encouraged the sharing of emerging applications, challenges and best practices in physical interpretation and forecasting.",
+    "url": "https://ml-helio.github.io/",
+    "amount": "$20k"
+  },
+  {
+    "period": "2017–2020",
+    "role": "Lead PI",
+    "title": "NWO VIDI — Real-time forecasting of killer electrons on satellite orbits",
+    "summary": "This VIDI research programme focused on predicting energetic radiation-belt electrons that can damage satellites. It combined physical modelling with Bayesian inference and physics-informed machine learning to improve estimates of particle flux along spacecraft orbits and quantify predictive uncertainties.",
+    "url": "https://ecamporeale.github.io/mlprojects.html",
+    "amount": "€860k"
+  },
+  {
+    "period": "2015–2019",
+    "role": "Lead PI",
+    "title": "CWI–INRIA — Data-enhanced simulations for space-weather prediction",
+    "summary": "The CWI–INRIA collaboration investigated how data-driven methods could complement numerical simulations of geospace and space-weather processes. The work connected computational plasma modelling with machine learning and statistical inference, seeking more useful predictions without abandoning physically grounded models.",
+    "amount": "€233k"
+  },
+  {
+    "period": "2023–2028",
+    "role": "Co-PI",
+    "title": "NASA SWORD — Space Weather Operational Readiness Development Center",
+    "summary": "The NASA SWORD Center of Excellence investigates the response of the near-Earth space environment to solar forcing, with a focus on impacts on spacecraft in low Earth orbit and cislunar space. Its programme connects thermospheric and ionospheric modelling with research aimed at improving the operational readiness of space-weather predictions.",
+    "url": "https://science.nasa.gov/sword/",
+    "amount": "$10M"
+  },
+  {
+    "period": "2023–2024",
+    "role": "Co-PI",
+    "title": "NOAA SBIR — Machine Intelligence for Space Weather (MINTS)",
+    "summary": "Machine Intelligence for Space Weather (MINTS) sought to make machine-learning methods easier to evaluate and transfer into space-weather operations. Led by NextGen Federal Systems under a NOAA SBIR award, the project proposed reproducible workflows, shared datasets and software tools for assessing candidate ML models.",
+    "url": "https://www.sbir.gov/awards/203867",
+    "amount": "$174,966"
+  },
+  {
+    "period": "2020–2023",
+    "role": "Co-PI",
+    "title": "NASA — Global Evolution and Local Dynamics of the Kinetic Solar Wind",
+    "summary": "This NASA research investigated how kinetic processes evolve in the solar wind, connecting local plasma dynamics with global evolution. The collaboration drew on numerical and theoretical approaches to understand processes that are difficult to capture in simplified fluid descriptions.",
+    "amount": "$1.2M"
+  },
+  {
+    "period": "2020–2022",
+    "role": "Co-I",
+    "title": "NASA DRIVE SOLSTICE — Solar Storms and Terrestrial Impacts Center",
+    "summary": "The SOLSTICE DRIVE Science Center brought together solar, heliospheric and geospace modelling to examine how solar storms propagate through the Sun–Earth system and produce terrestrial effects. The programme pursued integrated understanding of the chain of physical processes connecting solar disturbances to impacts near Earth.",
+    "url": "https://science.nasa.gov/wp-content/uploads/2024/06/drive-science-centers.pdf",
+    "amount": "$1.3M"
+  },
+  {
+    "period": "2019–2021",
+    "role": "Co-I",
+    "title": "NASA SWO2R — Inner-magnetospheric radiation-environment specification and forecast",
+    "summary": "The project investigated machine-learning approaches for specifying and forecasting energetic-particle conditions in the inner magnetosphere. It aimed to improve the information available about the radiation environment by combining observational data, statistical learning and physics-based understanding.",
+    "amount": "$500k"
+  },
+  {
+    "period": "2018–2021",
+    "role": "Co-PI",
+    "title": "Horizon 2020 AIDA — Artificial Intelligence Data Analysis",
+    "summary": "Artificial Intelligence Data Analysis (AIDA) developed open tools for combining and analysing heliophysics observations from multiple spacecraft. The European consortium advanced Python-based workflows, statistical and machine-learning analysis, and the integration of observational and simulated data to improve discovery and reuse of space-science data.",
+    "url": "https://cordis.europa.eu/project/id/776262",
+    "amount": "€1.5M"
+  },
+  {
+    "period": "2019–2023",
+    "role": "Co-PI",
+    "title": "Horizon 2020 ESCAPE — European Science Cluster of Astronomy & Particle Physics",
+    "summary": "ESCAPE brought together major European astronomy, astroparticle and particle-physics research infrastructures to develop interoperable open-science services. Its work supported FAIR data access, distributed analysis platforms and reproducible workflows across scientific communities with increasingly large and complex datasets.",
+    "url": "https://www.projectescape.eu/about-us",
+    "amount": "€16M"
+  },
+  {
+    "period": "2017–2021",
+    "role": "Co-I",
+    "title": "NWO — Let CO₂ spark!",
+    "summary": "This research programme examined the physical mechanisms of electrical breakdown and discharge relevant to high-voltage technologies, including the interaction between plasma processes and insulation systems. It connected fundamental research on discharge dynamics to practical challenges in electrical engineering.",
+    "amount": "€950k"
+  }
+]

@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap');:root{--bg:#f8f8f5;--ink:#172a37;--muted:#5f6f75;--accent:#bf7256;--line:#d9dedc;--tint:#eaf0ee;--dark:#142d3a;--width:1120px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}a:hover{color:#a9583d}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.wrap{width:min(calc(100% - 48px),var(--width));margin-inline:auto}.skip{position:absolute;left:-999px;top:5px}.skip:focus{left:12px;z-index:999;background:white;padding:8px}.site-header{border-bottom:1px solid var(--line);background:rgba(248,248,245,.97);position:sticky;top:0;z-index:20}.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:22px}.wordmark{display:flex;align-items:center;gap:13px;font-weight:700;letter-spacing:-.03em}.mark{font-size:21px;letter-spacing:-.08em}.dot{color:var(--accent)}.nav{display:flex;gap:26px;align-items:center}.nav a{font-size:13px;font-weight:700;color:#435b62}.nav a[aria-current=page],.nav a:hover{color:var(--accent)}.menu-toggle{display:none}.hero{background:var(--dark);color:#f6f9f7;overflow:hidden}.hero-grid{min-height:630px;display:grid;grid-template-columns:1.23fr .77fr;align-items:center;gap:30px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.19em;color:var(--accent);text-transform:uppercase;margin-bottom:22px}.hero h1,.subhero h1{font:500 clamp(62px,8vw,116px)/.99 'Newsreader',Georgia,serif;letter-spacing:-.05em;margin:0 0 25px}.hero h1 em,.subhero h1 em{font-weight:400;color:#e7a68b}.lead{font-size:clamp(18px,2vw,22px);max-width:700px;line-height:1.6;color:#bac8c9}.hero .lead{max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 20px;font-size:13px;font-weight:700;border:1px solid #a3b3b8;transition:background .2s}.btn.primary{background:#e2a18a;color:#1a2d36;border-color:#e2a18a}.btn.primary:hover{background:#f2c1ad}.btn.secondary{color:inherit}.btn.secondary:hover{background:#ffffff17;color:inherit}.position{color:#a6bcbe;font-size:13px;line-height:1.8;margin-top:40px}.hero-art{position:relative;aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(circle,#264e59 0%,#173744 50%,transparent 72%)}.orbit{position:absolute;border:1px solid #608692;border-radius:50%;transform:rotate(-24deg)}.orbit.one{width:36%;height:36%;opacity:.85}.orbit.two{width:66%;height:66%;opacity:.65}.orbit.three{width:94%;height:94%;opacity:.4}.orbit:after{content:'';position:absolute;width:9px;height:9px;top:14%;right:14%;border-radius:50%;background:#e5a18a;box-shadow:0 0 26px #edb097}.center-star{width:31%;height:31%;border-radius:50%;background:radial-gradient(circle at 38% 35%,#f3bd91,#be6b51 48%,#7e413d 72%,#24414b 73%);box-shadow:0 0 65px #bd765255}.art-caption{position:absolute;bottom:4%;color:#99b5b9;font-size:10px;letter-spacing:.13em;text-align:center;text-transform:uppercase}.section{padding-top:96px;padding-bottom:100px}.section-head{display:flex;justify-content:space-between;gap:60px;align-items:end;margin-bottom:34px}.section-head>p{max-width:405px;color:var(--muted);font-size:15px}h2{font:500 clamp(36px,4.4vw,58px)/1.12 'Newsreader',Georgia,serif;letter-spacing:-.035em;margin:0 0 24px}h3{margin:0 0 11px;font-size:20px;line-height:1.35;letter-spacing:-.025em}p{margin:0 0 17px}.topic-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.topic{border:1px solid var(--line);padding:32px;min-height:254px;position:relative;background:#fff}.topic>span:first-child,.highlights span,.kicker,.programme-list span,.tag{font-size:11px;letter-spacing:.13em;font-weight:700;color:var(--accent)}.topic h3{font:500 29px/1.15 'Newsreader',Georgia,serif;margin:25px 0 13px}.topic p{font-size:14px;color:var(--muted);max-width:430px}.topic .arrow{position:absolute;right:27px;bottom:21px;font-size:21px}.tint{background:var(--tint)}.two-column{display:grid;grid-template-columns:1fr 1fr;gap:90px}.two-column>div>p{color:var(--muted)}.highlights>div{padding:0 0 23px;margin-bottom:23px;border-bottom:1px solid #c9d4d2}.highlights h3{font:500 25px/1.2 'Newsreader',Georgia,serif;margin-top:9px}.highlights p{font-size:14px;color:var(--muted)}.text-link,.research-list a,.project a{color:#a65940;font-size:14px;font-weight:700}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.quick-grid>a{display:block;border-top:2px solid var(--ink);padding:25px 5px 15px}.quick-grid p{color:var(--muted);font-size:14px}.footer{background:#102935;color:#f0f4f2;padding:48px 0}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}.footer p,.footer small{color:#a5bcbf;font-size:12px}.footer-grid>div:nth-child(2){display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:8px;font-size:13px}.subhero{padding-top:100px;padding-bottom:66px}.subhero h1{font-size:clamp(48px,6.4vw,88px)}.subhero h1 em{color:var(--accent)}.subhero .lead{color:var(--muted);max-width:780px}.subhero .btn.secondary{color:var(--ink)}.research-list{padding-top:18px}.research-list article{display:grid;grid-template-columns:1fr 2fr;gap:40px;border-top:1px solid var(--line);padding:50px 0;scroll-margin-top:110px}.research-list article p{color:var(--muted);max-width:720px}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:23px}.project{background:white;border:1px solid var(--line);padding:34px;min-height:265px}.project h2{font-size:33px;margin-top:20px}.project p{font-size:14px;color:var(--muted)}.programme-list>div{border-bottom:1px solid #c8d5d3;display:grid;grid-template-columns:140px 1fr;gap:30px;padding:20px 0}.programme-list h3{font:500 25px/1.25 'Newsreader',Georgia,serif}.programme-list p{font-size:14px;color:var(--muted)}.small-note{font-size:12px;color:var(--muted);margin-top:20px}.pub-section{padding-top:20px}.pub-tools{border-top:1px solid var(--line);padding-top:24px}.search-label{display:block;font-weight:700;font-size:13px;margin-bottom:8px}#pub-search{width:100%;padding:16px 18px;border:1px solid var(--line);background:white;color:var(--ink);font:inherit}.filters{display:flex;flex-wrap:wrap;gap:9px;margin:17px 0}.filter{cursor:pointer;border:1px solid var(--line);padding:8px 13px;background:transparent;color:var(--ink);font:700 12px 'DM Sans',sans-serif}.filter.active{background:var(--ink);color:white}.year-heading{font:500 35px 'Newsreader',Georgia,serif;margin:44px 0 10px;border-bottom:1px solid var(--line);padding-bottom:9px}.paper{display:grid;grid-template-columns:82px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}.paper-year{color:var(--muted);font-size:12px}.paper h3{font-size:19px;margin-bottom:7px}.paper p{font-size:13px;color:var(--muted);margin-bottom:9px}.paper-links{display:flex;flex-wrap:wrap;gap:16px}.paper-links a{font-size:12px;font-weight:700;color:#a4563f;text-decoration:underline;text-underline-offset:3px}.paper .label{font-size:10px;color:#657779;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.pub-notes{border-top:2px solid var(--ink);margin-top:55px;padding-top:24px}.pub-notes h3{font:500 26px 'Newsreader',Georgia,serif}.pub-notes p{font-size:14px;color:var(--muted);max-width:860px}.pub-notes a{color:#a65940;text-decoration:underline}@media(max-width:900px){.nav{gap:13px}.nav a{font-size:12px}.hero-grid{min-height:530px}.two-column{gap:40px}.quick-grid{grid-template-columns:1fr 1fr}}@media(max-width:700px){.wrap{width:min(calc(100% - 32px),var(--width))}.header-inner{min-height:68px}.menu-toggle{display:block;background:none;border:1px solid var(--line);padding:7px 12px;font:600 13px 'DM Sans'}.nav{display:none;position:absolute;top:67px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:18px 25px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav a{padding:7px 0}.hero-grid{display:block;padding-top:76px;padding-bottom:65px}.hero-art{display:none}.hero h1{font-size:72px}.section{padding-top:64px;padding-bottom:65px}.section-head{display:block}.topic-grid,.two-column,.project-grid,.quick-grid,.footer-grid{grid-template-columns:1fr}.topic{min-height:225px}.research-list article{grid-template-columns:1fr;gap:8px;padding:38px 0}.subhero{padding-top:65px}.subhero h1{font-size:54px}.programme-list>div{grid-template-columns:1fr;gap:5px}.paper{grid-template-columns:1fr;gap:3px}.paper-year{display:none}.footer-grid{gap:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 2026 editorial redesign */
+:root{--bg:#faf9f5;--ink:#1c3441;--muted:#5d6c70;--accent:#a9644a;--line:#dcded8;--tint:#eff2ee;--dark:#223844;--width:1160px}
+.hero{background:#eeeae2;color:var(--ink);border-bottom:1px solid var(--line)}
+.hero .lead{color:#53666d}.hero .position{color:#66787c}.hero h1 em{color:#9d634e}.hero-grid{min-height:600px;grid-template-columns:1.05fr .95fr;gap:80px}.hero .btn.secondary{color:var(--ink);border-color:#8a9899}.hero .btn.primary,.btn.primary{background:#254757;border-color:#254757;color:#fff}.hero .btn.primary:hover,.btn.primary:hover{background:#386477;color:white}
+.portrait-wrap{position:relative;min-height:440px;max-width:420px;width:100%;margin:0 auto}.portrait{display:block;width:100%;height:auto;object-fit:contain;filter:grayscale(22%);border-radius:2px}.portrait-fallback{height:430px;display:grid;place-items:center;background:linear-gradient(150deg,#d6ddd7,#b4c5c5);color:#31525c;font:500 120px Newsreader,Georgia,serif}.portrait-fallback[hidden]{display:none}.portrait-caption{padding:13px 0;font:500 19px Newsreader,Georgia,serif;color:var(--ink)}.portrait-caption span{font:12px 'DM Sans',sans-serif;color:var(--muted)}
+.featured-feature{background:#f2f0e9;border-block:1px solid var(--line)}.feature-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:65px;align-items:center}.featured-feature h2{max-width:700px}.featured-feature p{color:var(--muted)}.feature-quote{border-left:2px solid var(--accent);padding:30px;background:#fffdfa}.feature-quote>span{color:var(--accent);font:700 11px 'DM Sans',sans-serif;letter-spacing:.15em}.feature-quote h3{font:500 32px/1.2 Newsreader,Georgia,serif;margin:20px 0}
+.quick-grid{grid-template-columns:repeat(4,1fr)}.grant-list{border-top:2px solid var(--ink)}.grant-row{display:grid;grid-template-columns:170px 1fr;gap:40px;border-bottom:1px solid var(--line);padding:23px 0}.grant-row h3{font:500 24px/1.25 Newsreader,Georgia,serif;margin:0 0 9px}.grant-row p{font-size:14px;color:var(--muted);margin:0}.grant-role{margin-top:8px!important}
+.download-strip{display:flex;justify-content:space-between;align-items:center;gap:25px;background:#e9eeeb;padding:24px 29px;margin-bottom:28px}.download-strip p{font-size:13px;color:var(--muted);margin:4px 0 0}.download-strip .btn{flex-shrink:0}
+.pub-card{display:grid;grid-template-columns:minmax(190px,33%) 1fr;gap:30px;border-bottom:1px solid var(--line);padding:26px 0;align-items:start}.pub-art{background:#e9edeb;aspect-ratio:600/375;overflow:hidden}.pub-art img{width:100%;height:100%;object-fit:cover}.pub-body h3{font:500 clamp(22px,2.6vw,30px)/1.2 Newsreader,Georgia,serif;letter-spacing:-.018em;margin:7px 0 11px}.pub-authors{font-size:13px;color:var(--muted)}.pub-summary{font-size:14px;line-height:1.6;max-width:700px}.pub-pending{font-size:11px!important;color:#906f60!important;font-style:italic}.paper-links a{display:inline-block;padding:6px 0}.pub-card .label{letter-spacing:.09em;font-size:11px;color:var(--accent);text-transform:uppercase;font-weight:700}.year-heading{margin-top:46px}
+@media(max-width:980px){.nav{gap:12px}.nav a{font-size:11px}.quick-grid{grid-template-columns:repeat(2,1fr)}.hero-grid{gap:35px}}
+@media(max-width:700px){.hero-grid{display:flex;flex-direction:column-reverse;align-items:stretch;padding-top:30px}.portrait-wrap{max-width:290px;min-height:0;margin:0}.portrait{height:auto;aspect-ratio:auto;object-fit:contain}.portrait-fallback{height:auto;aspect-ratio:4/5}.hero h1{font-size:64px}.feature-layout{grid-template-columns:1fr;gap:25px}.quick-grid{grid-template-columns:1fr}.grant-row{grid-template-columns:1fr;gap:5px}.download-strip{display:block}.download-strip .btn{margin-top:14px}.pub-card{grid-template-columns:1fr;gap:16px}.pub-art{max-height:250px}}
+
+/* Only genuine, verified figures are displayed in publication cards */
+.pub-card-no-figure{grid-template-columns:1fr!important;}
+.pub-card-no-figure .pub-body{max-width:850px;}
+
+/* People and alumni */
+.people-intro{padding-top:0;padding-bottom:10px}.people-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-top:2px solid var(--ink);padding-top:24px}.people-stats>div{display:flex;gap:14px;align-items:start}.people-stats strong{font:500 43px/1 Newsreader,Georgia,serif;color:var(--accent)}.people-stats span{font-size:12px;line-height:1.5;color:var(--muted);max-width:190px}.people-section{padding-top:65px;padding-bottom:58px}.people-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.person{border:1px solid var(--line);background:#fff;padding:25px;min-width:0}.person-overline{font-size:10px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:var(--accent)}.person h3{font:500 26px/1.15 Newsreader,Georgia,serif;margin:13px 0}.person-topic{font-size:13px;color:var(--muted);min-height:44px}.person-affiliation{font-size:13px;font-weight:700;margin:18px 0 8px}.person-affiliation a{text-decoration:underline;text-underline-offset:2px}.person-verification{font-size:11px;color:#738285}.people-networks{max-width:780px}.people-networks a{color:var(--accent);text-decoration:underline}.nav{gap:17px}.nav a{font-size:12px}.quick-grid{grid-template-columns:repeat(3,1fr)}@media(max-width:980px){.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{gap:10px}.nav a{font-size:11px}}@media(max-width:700px){.people-grid,.people-stats,.quick-grid{grid-template-columns:1fr}.people-stats>div{padding-bottom:10px}.people-section{padding-top:55px;padding-bottom:45px}}
+
+/* Grants page: readable one-paragraph project summaries */
+.grant-row .grant-summary{font-size:16px;line-height:1.65;color:var(--ink);max-width:78ch;margin:8px 0 10px}.grant-row .grant-link{font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;display:inline-block;margin-top:3px}.grant-row .grant-link:hover{text-decoration-thickness:2px}
+
+/* Accessible site-wide type scale — Nov 2026 */
+html{font-size:18px}
+body{font-size:18px;line-height:1.7}
+.wordmark{font-size:20px;letter-spacing:-.025em;white-space:nowrap}.mark{font-size:27px}
+.header-inner{min-height:92px}.nav{gap:16px}.nav a{font-size:15px;line-height:1.4;font-weight:700}
+.eyebrow,.kicker,.tag,.topic>span:first-child,.highlights span,.programme-list span{font-size:13px;letter-spacing:.12em}
+.hero h1{font-size:clamp(72px,8.4vw,122px)}
+.subhero h1{font-size:clamp(62px,7.3vw,100px)}
+h2{font-size:clamp(43px,4.7vw,66px)}
+h3{font-size:24px}.lead{font-size:clamp(21px,2.1vw,25px)}
+.section-head>p,.topic p,.project p,.programme-list p,.quick-grid p,.highlights p,.footer p,.grant-row .grant-summary{font-size:17px}
+.topic h3{font-size:34px}.highlights h3,.programme-list h3{font-size:29px}
+.project h2{font-size:39px}.grant-row h3{font-size:29px}.grant-row p{font-size:17px}
+.text-link,.research-list a,.project a,.grant-row .grant-link{font-size:16px}
+.btn{font-size:16px;padding:15px 22px}.search-label{font-size:16px}
+.filter{font-size:14px;padding:11px 15px}.small-note{font-size:14px}
+.download-strip strong{font-size:20px}.download-strip p{font-size:16px}
+.pub-body h3{font-size:clamp(27px,2.8vw,35px)}
+.pub-authors,.pub-summary,.pub-notes p{font-size:16px}
+.pub-card .label,.paper-links a{font-size:14px}.year-heading{font-size:42px}
+.person h3{font-size:31px}.person-overline{font-size:13px}.person-topic,.person-affiliation{font-size:16px}.person-verification{font-size:13px}
+.people-stats span{font-size:16px;max-width:240px}.people-stats strong{font-size:52px}
+.footer p,.footer small,.footer-grid>div:nth-child(2){font-size:15px}
+.portrait-caption{font-size:23px}.portrait-caption span{font-size:15px}
+.network-heading{font:500 31px/1.2 'Newsreader',Georgia,serif;margin:40px 0 17px}
+.network-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.network-person{display:flex;flex-direction:column;gap:7px;border:1px solid var(--line);background:white;padding:20px 23px;transition:border-color .15s}
+.network-person:hover{border-color:var(--accent)}.network-name{font:500 25px/1.2 'Newsreader',Georgia,serif}
+.network-hint{font-size:14px;color:var(--accent);font-weight:600}
+@media(max-width:1120px){
+ .header-inner{min-height:78px}.menu-toggle{display:block;background:none;border:1px solid var(--line);padding:10px 15px;font:600 16px 'DM Sans',sans-serif}
+ .nav{display:none;position:absolute;top:77px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:18px max(22px,5vw);border-bottom:1px solid var(--line);gap:3px}
+ .nav.open{display:flex}.nav a{font-size:18px;padding:9px 0}
+}
+@media(max-width:800px){.network-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .hero h1{font-size:clamp(60px,12vw,82px)}.subhero h1{font-size:clamp(54px,10vw,70px)}
+ h2{font-size:clamp(40px,8vw,55px)}.topic h3{font-size:31px}.network-grid{grid-template-columns:1fr}
+ .download-strip .btn{width:100%;text-align:center}
+ .footer p,.footer small{font-size:15px}
+}
+
+
+/* Wider descriptive text blocks and an unclipped 4:5 portrait. */
+:root { --width: 1280px; }
+.subhero .lead { max-width: none; width: 100%; }
+.section-head { align-items: start; flex-wrap: wrap; }
+.section-head > p { max-width: none; flex: 1 1 520px; }
+.section-head > div { flex: 1 1 420px; }
+.intro-wide, .prose-page > p { max-width: 100%; }
+.research-list article p { max-width: none; }
+.hero .lead { max-width: none; }
+.portrait { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+.prose-page { max-width: 100%; }
+.prose-page > p { line-height: 1.8; }
+.prose-page .actions { margin: 32px 0 55px; }
+#current-work { scroll-margin-top: 105px; }
+@media (max-width: 700px) {
+  .section-head > div, .section-head > p { flex-basis: 100%; }
+}
+
+/* Featured perspectives, November 2026 */
+.perspectives-section { background: #f2f0e9; border-block: 1px solid var(--line); }
+.perspectives-intro { max-width: 900px; font-size: 19px; color: var(--muted); line-height: 1.7; margin-bottom: 35px; }
+.perspectives-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; }
+.perspective-item { padding: 35px; background: #fffdfa; border: 1px solid var(--line); }
+.perspective-meta { color: var(--accent); font-weight: 700; font-size: 13px; letter-spacing: .11em; margin-bottom: 20px; }
+.perspective-item h3 { font: 500 clamp(28px, 3vw, 37px)/1.18 'Newsreader', Georgia, serif; margin-bottom: 16px; }
+.perspective-item p { font-size: 17px; color: var(--muted); line-height: 1.7; }
+.perspective-item a { color: #a65940; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.perspective-item .perspective-note { margin-top: 23px; padding-top: 17px; border-top: 1px solid var(--line); font-size: 15px; }
+.perspectives-research { border-top: 1px solid var(--line); }
+.perspectives-research .wrap > p { max-width: 100%; font-size: 19px; line-height: 1.75; }
+@media (max-width: 700px) { .perspectives-grid { grid-template-columns: 1fr; } .perspective-item { padding: 25px; } }
+
+
+/* November 2026 layout fixes */
+/* Publications: use the full content width instead of the former 850px cap. */
+.pub-section, #pub-list, .publications, .pub-card, .pub-body { width: 100%; max-width: none; min-width: 0; box-sizing: border-box; }
+.pub-card-no-figure { display:block; }
+.pub-card-no-figure .pub-body { max-width:none; width:100%; }
+.pub-card { grid-template-columns: minmax(210px, 30%) minmax(0, 1fr); }
+.pub-card h3, .pub-card p { overflow-wrap: anywhere; }
+/* Portrait remains 4:5 from the supplied file, at a slightly smaller maximum size. */
+.portrait-wrap { max-width: 350px; min-height:0; }
+.portrait { width: 100%; height: auto; aspect-ratio:auto; object-fit:contain; }
+/* Figures for each AI-for-science theme. No claims of representing specific results. */
+.research-figure { margin:0 0 27px; max-width:100%; }
+.research-figure img { display:block; width:100%; height:auto; max-height:300px; object-fit:cover; background:#e8eeeb; border:1px solid var(--line); }
+.research-figure figcaption { font-size:12px; letter-spacing:.025em; color:var(--muted); padding:7px 0 0; }
+@media(max-width:700px) { .portrait-wrap { max-width:280px; } .pub-card { display:block; } .research-figure img { max-height:220px; } }
+
+/* BenchLab links and NASA citizen-science outcome */
+.grant-links,.inline-resource-links{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin-top:12px}
+.grant-links .grant-link{display:inline-block;margin:0}
+.inline-resource-links a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.highlights .text-link{display:inline-block;margin-top:8px;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+
+/* Version 6: research image column, full-width homepage heading, portrait and links */
+.home-full-heading { display:block; width:100%; }
+.home-full-heading > div { width:100%; max-width:none; }
+.home-full-heading h2 { width:100%; max-width:none; }
+.portrait-caption { display:none; }
+/* Portrait slightly more compact with no forced crop. */
+.portrait-wrap { max-width:320px; min-height:0; }
+.research-list > article {
+  display:grid;
+  grid-template-columns:minmax(160px,240px) minmax(0,1fr);
+  column-gap:34px; row-gap:18px; align-items:start;
+}
+.research-list > article > .kicker { grid-column:1 / -1; }
+.research-list > article > .research-figure {
+  grid-column:1; grid-row:2; margin:2px 0 0; width:100%;
+}
+.research-list > article > .research-copy { grid-column:2; grid-row:2; min-width:0; }
+.research-list > article .research-figure img {
+  width:100%; height:auto; max-height:none; object-fit:contain;
+}
+.research-list > article .research-figure figcaption { font-size:12px; }
+.highlights .pending-slides { display:inline-block; margin-top:8px; color:var(--muted); text-decoration:none; cursor:default; }
+@media(max-width:700px){
+  .portrait-wrap { max-width:265px; }
+  .research-list > article { grid-template-columns:minmax(0,1fr); row-gap:14px; }
+  .research-list > article > .kicker { grid-column:1; grid-row:1; }
+  .research-list > article > .research-figure { grid-column:1; grid-row:2; max-width:260px; }
+  .research-list > article > .research-copy { grid-column:1; grid-row:3; }
+}
+
+/* November 2026 updates: layouts, titles, publication gutters. */
+.hero .position-prominent { font-size:clamp(17px,1.6vw,21px); line-height:1.75; font-weight:500; color:#415962; margin-top:30px; }
+.research-list > article { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:24px 42px; align-items:start; }
+.research-list > article > .kicker { grid-column:1; grid-row:1; align-self:end; font-size:15px; }
+.research-list > article > .research-figure { grid-column:1; grid-row:2; width:100%; margin:0; }
+.research-list > article > .research-copy { grid-column:2; grid-row:1 / span 2; }
+.research-list > article .research-figure img { width:100%; max-height:none; height:auto; object-fit:cover; border-radius:3px; }
+.research-list > article .research-copy h2 { font-size:clamp(35px,3.5vw,52px); line-height:1.13; }
+.grants-full-title .section-head, .full-section-title { width:100%; max-width:none; }
+.pub-section.wrap { width:min(calc(100% - 84px),1100px); margin-inline:auto; }
+.pub-card-no-figure .pub-body { max-width:100%; }
+@media(max-width:700px) {
+ .hero .position-prominent { font-size:17px; }
+ .research-list > article { grid-template-columns:1fr; gap:15px; }
+ .research-list > article > .kicker { grid-column:1; grid-row:1; }
+ .research-list > article > .research-figure { grid-column:1; grid-row:2; }
+ .research-list > article > .research-copy { grid-column:1; grid-row:3; }
+ .pub-section.wrap { width:calc(100% - 36px); }
+}
+
+/* Version 8: grant award amounts, edited-book legibility */
+.grant-amount { margin: 6px 0 0; font-size: 16px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+.book-cover { float:left; width:min(210px,35%); margin:0 30px 24px 0; }
+.book-cover img { display:block; width:100%; height:auto; border:1px solid var(--line); }
+.prose-page::after { content:""; display:block; clear:both; }
+.pub-card h3,.prose-page h2,.subhero h1 { overflow-wrap:break-word; word-break:normal; }
+@media(max-width:650px) { .book-cover { float:none; width:180px; margin:0 0 24px; } }
