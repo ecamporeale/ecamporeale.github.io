@@ -4,41 +4,36 @@
       "name": "Samuel Burles",
       "relationship": "PhD researcher",
       "topic": "Machine-learning-based plasma-fluid closure relations",
-      "affiliation": "QMUL; listed as current in August 2026 CV",
-      "url": "",
-      "verification": "cv"
+      "affiliation": "QMUL",
+      "url": ""
     },
     {
       "name": "Manuel Lacal",
       "relationship": "PhD researcher (co-supervision)",
       "topic": "Physics-informed neural networks for geomagnetic storms",
-      "affiliation": "University of Trento; listed as current in August 2026 CV",
-      "url": "",
-      "verification": "cv"
+      "affiliation": "University of Trento",
+      "url": ""
     },
     {
       "name": "Bruno Fernandes Garcia",
       "relationship": "PhD researcher (co-supervision)",
       "topic": "Solar reconstruction using physics-informed neural networks",
-      "affiliation": "INPE, Brazil; listed as current in August 2026 CV",
-      "url": "",
-      "verification": "cv"
+      "affiliation": "INPE, Brazil",
+      "url": ""
     },
     {
       "name": "Prateek Mayank",
       "relationship": "Postdoctoral researcher",
       "topic": "Solar wind and machine learning",
-      "affiliation": "Jack Eddy Fellowship; listed as current in August 2026 CV",
-      "url": "",
-      "verification": "cv"
+      "affiliation": "Jack Eddy Fellowship",
+      "url": ""
     },
     {
       "name": "Andong Hu",
       "relationship": "Postdoctoral researcher",
       "topic": "Machine learning for geomagnetic activity",
       "affiliation": "Listed under both current and past in August 2026 CV; status to confirm",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     }
   ],
   "postdocs": [
@@ -47,80 +42,70 @@
       "relationship": "Postdoctoral researcher",
       "topic": "CME arrival-time prediction",
       "affiliation": "Snappet",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Brian Swiger",
       "relationship": "Postdoctoral researcher",
       "topic": "Multi-hour geomagnetic forecasts for thermospheric modelling",
       "affiliation": "US Department of Energy",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Luiz Guedes dos Santos",
       "relationship": "Postdoctoral researcher",
       "topic": "Solar-wind prediction with machine learning",
       "affiliation": "Shell USA",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Andong Hu",
       "relationship": "Postdoctoral researcher",
       "topic": "AIDApy and machine learning for space physics",
-      "affiliation": "University of Colorado (CV record; current status to confirm)",
-      "url": "",
-      "verification": "cv"
+      "affiliation": "University of Colorado",
+      "url": ""
     },
     {
       "name": "George Wilkie",
       "relationship": "Postdoctoral researcher",
       "topic": "Radiation-belt electron forecasting",
       "affiliation": "Princeton Plasma Physics Laboratory · Research Physicist",
-      "url": "https://www.pppl.gov/people/george-wilkie",
-      "verification": "verified"
+      "url": "https://www.pppl.gov/people/george-wilkie"
     },
     {
       "name": "Bala Poduval",
       "relationship": "Postdoctoral researcher",
       "topic": "Solar-wind forecasting with machine learning",
       "affiliation": "University of New Hampshire",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Rakesh Sarma",
       "relationship": "Postdoctoral researcher",
       "topic": "Bayesian calibration of radiation-belt simulations",
       "affiliation": "Forschungszentrum Jülich · Jülich Supercomputing Centre",
-      "url": "https://www.fz-juelich.de/profile/sarma_r",
-      "verification": "verified"
+      "url": "https://www.fz-juelich.de/profile/sarma_r"
     },
     {
       "name": "Carl Shneider",
       "relationship": "Postdoctoral researcher",
       "topic": "Deep learning from solar imagery",
       "affiliation": "University of Luxembourg · Research Associate",
-      "url": "https://orcid.org/0000-0002-3689-6959",
-      "verification": "verified"
+      "url": "https://orcid.org/0000-0002-3689-6959"
     },
     {
       "name": "Algo Carè",
       "relationship": "Postdoctoral researcher (ERCIM fellow)",
       "topic": "Reliable uncertainty quantification",
       "affiliation": "University of Brescia",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Emanuele Cazzola",
       "relationship": "Visiting postdoctoral researcher",
       "topic": "Neutral Vlasov modelling",
       "affiliation": "CNRS",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     }
   ],
   "phd": [
@@ -129,56 +114,49 @@
       "relationship": "PhD supervisor",
       "topic": "Machine learning for space-weather simulations",
       "affiliation": "Eindhoven University of Technology / CWI",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Raffaello Foldes",
       "relationship": "PhD co-supervision",
       "topic": "Plasma turbulence and energy transfer",
       "affiliation": "CNRS Lyon",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Casper Rutjes",
       "relationship": "PhD co-supervision",
       "topic": "Poisson solvers on adaptive meshes",
       "affiliation": "Eindhoven University of Technology",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Ashuthosh Agnihotri",
       "relationship": "PhD co-supervision",
       "topic": "Sampling methods for uncertainty quantification",
       "affiliation": "Eindhoven University of Technology",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Simon Wing",
       "relationship": "PhD co-supervision (as listed in CV)",
       "topic": "Solar wind plasma and energy transfer to the magnetosphere",
       "affiliation": "Eindhoven University of Technology",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Marina Gruet",
       "relationship": "PhD research visitor / internship",
       "topic": "Machine learning forecasts of geomagnetic indices",
       "affiliation": "ONERA / CWI",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     },
     {
       "name": "Christopher Haynes",
       "relationship": "PhD project collaborator",
       "topic": "Electron kinetics in solar-wind turbulence",
       "affiliation": "Queen Mary University of London",
-      "url": "",
-      "verification": "cv"
+      "url": ""
     }
   ],
   "research_network": [

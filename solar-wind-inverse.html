@@ -1,156 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1" name="viewport">
-  <meta content="Research in machine learning, space weather and computational physics." name="description">
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Research in machine learning, space weather and computational physics." name="description"/>
+<title>
    SolarWindInverseProblem | Enrico Camporeale
   </title>
-  <link href="assets/site.css" rel="stylesheet">
-  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml">
- </head>
- <body>
-  <a class="skip" href="#content">
+<link href="assets/site.css" rel="stylesheet"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+</head>
+<body>
+<a class="skip" href="#content">
    Skip to content
   </a>
-  <header class="site-header">
-   <div class="wrap header-inner">
-    <a class="wordmark" href="index.html">
-     <span class="mark">
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="wordmark" href="index.html">
+<span class="mark">
       EC
       <span class="dot">
        .
       </span>
-     </span>
-     <span>
+</span>
+<span>
       Enrico Camporeale
      </span>
-    </a>
-    <button aria-controls="nav" aria-expanded="false" class="menu-toggle">
+</a>
+<button aria-controls="nav" aria-expanded="false" class="menu-toggle">
      Menu
      <span aria-hidden="true">
       ☰
      </span>
-    </button>
-    <nav aria-label="Main navigation" class="nav" id="nav">
-     <a href="index.html">
+</button>
+<nav aria-label="Main navigation" class="nav" id="nav">
+<a href="index.html">
       Home
      </a>
-     <a href="research.html">
+<a href="research.html">
       AI for science
      </a>
-     <a href="grants.html">
+<a href="grants.html">
       Grants
      </a>
-     <a href="publications.html">
+<a href="publications.html">
       Publications
      </a>
-     <a aria-current="page" href="software.html">
+<a aria-current="page" href="software.html">
       Software
      </a>
-     <a href="people.html">
+<a href="people.html">
       People
      </a>
-     <a href="teaching.html">
+<a href="teaching.html">
       Teaching
      </a>
-     <a href="cv.html">
+<a href="cv.html">
       About / CV
      </a>
-    </nav>
-   </div>
-  </header>
-  <main id="content">
-   <section class="subhero wrap">
-    <div class="eyebrow">
-     RESEARCH SOFTWARE &middot; SOLAR WIND
+</nav>
+</div>
+</header>
+<main id="content">
+<section class="subhero wrap">
+<div class="eyebrow">
+     RESEARCH SOFTWARE · SOLAR WIND
     </div>
-    <h1>
+<h1>
      Solar-wind
      <em>
-      inverse problem.
+      inverse problem
      </em>
-    </h1>
-    <p class="lead">
+</h1>
+<p class="lead">
      Inferring solar-wind boundary conditions using remote sensing, in-situ observations and differentiable heliospheric dynamics.
     </p>
-   </section>
-   <section class="section wrap prose-page">
-    <div class="eyebrow">
+</section>
+<section class="section wrap prose-page">
+<div class="eyebrow">
      OVERVIEW
     </div>
-    <h2>
-     Connecting observations and physics.
-    </h2>
-    <p>
-     Predicting solar-wind conditions near Earth requires an estimate of the solar wind entering the inner boundary of heliospheric models. In this research, the boundary is inferred by comparing propagated solar-wind solutions with spacecraft measurements and using derivatives through the numerical model to refine the estimate.
-    </p>
-    <p>
-     The work explores how neural models of solar observations, inverse modelling and physically structured propagation can be combined without allowing the inferred boundary to simply overfit sparse measurements.
-    </p>
-    <div class="actions">
-     <a class="btn primary" href="https://github.com/ecamporeale/SolarWindInverseProblem" rel="noopener noreferrer" target="_blank">
-      Source code on GitHub &nearrow;
+<h2>Differentiable inverse reconstruction</h2>
+<p>The effective solar-wind speed at 21.5 solar radii is not measured directly. We infer this inner-boundary speed by differentiating through a heliospheric transport model and fitting propagated speeds to spacecraft observations near Earth.</p>
+<p>Solar images and magnetograms provide predictors of the inferred boundary. Feature screening identifies coronal-hole area, distance from the ecliptic and darkness as informative variables; recent history and the previous solar rotation also contribute.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/ecamporeale/SolarWindInverseProblem" rel="noopener noreferrer" target="_blank">
+      Source code on GitHub ↗
      </a>
-     <a class="btn secondary" href="research.html#current-work">
-      Current research &nearrow;
+<a class="btn secondary" href="research.html#current-work">
+      Current research ↗
      </a>
-    </div>
-    <h2>
+<a class="btn secondary" href="https://arxiv.org/abs/2611.01310" rel="noopener noreferrer" target="_blank">Read the Part I preprint ↗</a></div>
+<h2>
      Methods and questions
     </h2>
-    <p>
-     The approach combines a time-dependent kinematic solar-wind solver, gradient-based inversion and machine-learning representations of near-Sun conditions. Research questions include regularisation of ill-constrained inverse problems, generalisation across solar conditions and quantitative forecast verification.
-    </p>
-    <p>
-     For software installation instructions, current development status and released data, refer to the source repository.
-    </p>
-   </section>
-  </main>
-  <footer class="footer">
-   <div class="wrap footer-grid">
-    <div>
-     <strong>
+<p>The study combines finite-volume heliospheric transport, gradient-based boundary reconstruction and chronological cross-validation over solar cycle 24. For high-speed streams above 600 km/s, ROC AUC is 0.879, compared with 0.802 for 27-day recurrence and 0.850 for linear regression. See the paper for the full evaluation and limitations.</p>
+<p>The code repository contains the implementation and available accompanying materials. Check the repository for current data availability.</p>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap footer-grid">
+<div>
+<strong>
       Enrico Camporeale
      </strong>
-     <p>
+<p>
       Queen Mary University of London
-      <br>
-      Machine learning &middot; Space physics &middot; Computational science
+      <br/>
+      Machine learning · Space physics · Computational science
      </p>
-    </div>
-    <div>
-     <a href="mailto:enrico.camporeale@qmul.ac.uk">
+</div>
+<div>
+<a href="mailto:enrico.camporeale@qmul.ac.uk">
       Email
      </a>
-     <a href="https://orcid.org/0000-0002-7862-6383">
+<a href="https://orcid.org/0000-0002-7862-6383">
       ORCID
      </a>
-     <a href="https://scholar.google.com/citations?user=lo4lPPQAAAAJ">
+<a href="https://scholar.google.com/citations?user=lo4lPPQAAAAJ">
       Google Scholar
      </a>
-     <a href="https://github.com/ecamporeale">
+<a href="https://github.com/ecamporeale">
       GitHub
      </a>
-    </div>
-    <div>
-     <small>
-      &copy;
-      <span id="year">
-       2026
-      </span>
-      Enrico Camporeale. Hosted on GitHub Pages.
-     </small>
-     <br>
-     <small>
-      Last major redesign: November 2026.
-     </small>
-    </div>
-   </div>
-  </footer>
-  <script defer src="assets/site.js">
-  </script>
- </body>
+</div>
+<div>
+<br/>
+</div>
+</div>
+</footer>
+<script defer="" src="assets/site.js">
+</script>
+</body>
 </html>
-

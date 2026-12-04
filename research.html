@@ -1,327 +1,291 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <meta content="Research in machine learning, space weather and computational physics." name="description"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Research in machine learning, space weather and computational physics." name="description"/>
+<title>
    AI for Science | Enrico Camporeale
   </title>
-  <link href="assets/site.css" rel="stylesheet"/>
-  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
- </head>
- <body>
-  <a class="skip" href="#content">
+<link href="assets/site.css" rel="stylesheet"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+</head>
+<body>
+<a class="skip" href="#content">
    Skip to content
   </a>
-  <header class="site-header">
-   <div class="wrap header-inner">
-    <a class="wordmark" href="index.html">
-     <span class="mark">
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="wordmark" href="index.html">
+<span class="mark">
       EC
       <span class="dot">
        .
       </span>
-     </span>
-     <span>
+</span>
+<span>
       Enrico Camporeale
      </span>
-    </a>
-    <button aria-controls="nav" aria-expanded="false" class="menu-toggle">
+</a>
+<button aria-controls="nav" aria-expanded="false" class="menu-toggle">
      Menu
      <span aria-hidden="true">
       ☰
      </span>
-    </button>
-    <nav aria-label="Main navigation" class="nav" id="nav">
-     <a href="index.html">
+</button>
+<nav aria-label="Main navigation" class="nav" id="nav">
+<a href="index.html">
       Home
      </a>
-     <a aria-current="page" href="research.html">
+<a aria-current="page" href="research.html">
       AI for science
      </a>
-     <a href="grants.html">
+<a href="grants.html">
       Grants
      </a>
-     <a href="publications.html">
+<a href="publications.html">
       Publications
      </a>
-     <a href="software.html">
+<a href="software.html">
       Software
      </a>
-     <a href="people.html">
+<a href="people.html">
       People
      </a>
-     <a href="teaching.html">
+<a href="teaching.html">
       Teaching
      </a>
-     <a href="cv.html">
+<a href="cv.html">
       About / CV
      </a>
-    </nav>
-   </div>
-  </header>
-  <main id="content">
-   <section class="subhero wrap">
-    <div class="eyebrow">
+</nav>
+</div>
+</header>
+<main id="content">
+<section class="subhero wrap">
+<div class="eyebrow">
      AI FOR SCIENCE
     </div>
-    <h1>
+<h1>
      AI for
      <em>
-      science.
+      science
      </em>
-    </h1>
-    <p class="lead">
-     I develop scientific machine-learning methods grounded in physical principles, from inverse problems and uncertainty quantification to numerical plasma modelling and space-weather forecasting. The themes below describe the methods; the current work section highlights concrete research initiatives.
-    </p>
-   </section>
-   <section class="section wrap research-list">
-    <article id="physics-ml">
-     <div class="kicker">
-      01 &middot; SCIENTIFIC MACHINE LEARNING
+</h1>
+<p class="lead">My research combines physical models with machine learning, numerical simulation and statistical inference. Applications include the solar wind, the terrestrial magnetosphere, the thermosphere and plasma dynamics.</p>
+</section>
+<section class="section wrap research-list">
+<article id="physics-ml">
+<div class="kicker">
+      01 · SCIENTIFIC MACHINE LEARNING
      </div>
-     <figure class="research-figure">
-      <img alt="Conceptual illustration of differentiable scientific models and neural networks" height="306" loading="lazy" src="assets/images/themes/physics-ml.webp" width="823"/>
-     </figure>
-     <div class="research-copy">
-      <h2>
+<figure class="research-figure">
+<img alt="Conceptual illustration of differentiable scientific models and neural networks" height="306" loading="lazy" src="assets/images/themes/physics-ml.webp" width="823"/>
+</figure>
+<div class="research-copy">
+<h2>
        Physics-informed ML, inverse problems and differentiable models
       </h2>
-      <p>
-       Learning unknown model components while retaining physical structure: differentiable numerical solvers for inverse problems, physical constraints in machine learning, and grey-box systems that combine mechanistic simulation with observations.
-      </p>
-      <p>
+<p>I use differentiable numerical solvers to infer model parameters and boundary conditions from observations. Recent applications include learning solar-wind inner boundary speeds at 21.5 solar radii and discovering terms in radiation-belt transport equations.</p>
+<p>
        Recent examples include reconstruction of solar-wind inner boundary conditions, model discovery in radiation belts and neural approaches to plasma closure relations.
       </p>
-      <a href="research.html#current-work">
-       See current work &nearrow;
+<a href="research.html#current-work">
+       See current work ↗
       </a>
+</div>
+</article>
+<article id="uncertainty">
+<div class="kicker">
+      02 · UNCERTAINTY &amp; RELIABILITY
      </div>
-    </article>
-    <article id="uncertainty">
-     <div class="kicker">
-      02 &middot; UNCERTAINTY &amp; RELIABILITY
-     </div>
-     <figure class="research-figure">
-      <img alt="Conceptual illustration of predictive uncertainty and rare outcomes" height="306" loading="lazy" src="assets/images/themes/uncertainty.webp" width="836"/>
-     </figure>
-     <div class="research-copy">
-      <h2>
+<figure class="research-figure">
+<img alt="Conceptual illustration of predictive uncertainty and rare outcomes" height="306" loading="lazy" src="assets/images/themes/uncertainty.webp" width="836"/>
+</figure>
+<div class="research-copy">
+<h2>
        Probabilistic prediction and rare events
       </h2>
-      <p>
-       Forecasts should communicate what is known, what remains uncertain and how they behave in the tails of a distribution. This programme includes adaptive sampling, probabilistic post-processing, uncertainty estimates for deterministic models (ACCRUE), and approaches to imbalanced regression such as PARIS.
-      </p>
-      <a href="https://arxiv.org/abs/2512.06950">
-       PARIS preprint &nearrow;
+<p>ACCRUE estimates the uncertainty of existing deterministic predictions. PARIS addresses a different problem: imbalanced regression, where conventional training gives insufficient weight to rare but scientifically important extremes.</p>
+<a href="https://arxiv.org/abs/2512.06950">
+       PARIS preprint ↗
       </a>
+</div>
+</article>
+<article id="space-weather">
+<div class="kicker">
+      03 · HELIOPHYSICS
      </div>
-    </article>
-    <article id="space-weather">
-     <div class="kicker">
-      03 &middot; HELIOPHYSICS
-     </div>
-     <figure class="research-figure">
-      <img alt="Conceptual illustration of solar wind travelling from Sun to Earth" height="292" loading="lazy" src="assets/images/themes/space-weather.webp" width="823"/>
-     </figure>
-     <div class="research-copy">
-      <h2>
+<figure class="research-figure">
+<img alt="Conceptual illustration of solar wind travelling from Sun to Earth" height="292" loading="lazy" src="assets/images/themes/space-weather.webp" width="823"/>
+</figure>
+<div class="research-copy">
+<h2>
        Solar wind and space-weather forecasting
       </h2>
-      <p>
-       Methods for forecasting and understanding disturbances throughout the Sun&ndash;Earth system, including solar wind, geomagnetic storms, radiation belts, solar energetic particles and solar-flare forecast verification. Research spans new methodologies, operational requirements and rigorous evaluation.
-      </p>
-      <p>
-       <strong>
+<p>My work includes solar-wind speed and geomagnetic-index prediction, solar-flare forecast verification, and the assessment of machine-learning methods against operational baselines.</p>
+<p>
+<strong>
         Community benchmarking and operational evaluation.
        </strong>
        Through the NASA Heliophysics Citizen Science award, I am involved in the FDL BenchLab Solar Wind Prediction Competition, which evaluates 72-hour predictions against subsequent ACE observations. This live benchmark helps connect algorithmic development to reproducible evaluation and operational forecasting.
       </p>
-      <p class="inline-resource-links">
-       <a href="https://fdl.ai/benchlab-solar-wind-prediction-2026" rel="noopener noreferrer" target="_blank">
-        Competition overview &nearrow;
+<p class="inline-resource-links">
+<a href="https://fdl.ai/benchlab-solar-wind-prediction-2026" rel="noopener noreferrer" target="_blank">
+        Competition overview ↗
        </a>
-       <a href="https://benchlab.live/leaderboard" rel="noopener noreferrer" target="_blank">
-        Live leaderboard &nearrow;
+<a href="https://benchlab.live/leaderboard" rel="noopener noreferrer" target="_blank">
+        Live leaderboard ↗
        </a>
-      </p>
-      <a href="https://ml-space-weather.github.io/">
-       Machine Learning for Space Weather group &nearrow;
+</p>
+<a href="https://ml-space-weather.github.io/">
+       Machine Learning for Space Weather group ↗
       </a>
+</div>
+</article>
+<article id="plasma">
+<div class="kicker">
+      04 · COMPUTATIONAL PHYSICS
      </div>
-    </article>
-    <article id="plasma">
-     <div class="kicker">
-      04 &middot; COMPUTATIONAL PHYSICS
-     </div>
-     <figure class="research-figure">
-      <img alt="Conceptual illustration of magnetic reconnection and plasma turbulence" height="292" loading="lazy" src="assets/images/themes/plasma.webp" width="836"/>
-     </figure>
-     <div class="research-copy">
-      <h2>
+<figure class="research-figure">
+<img alt="Conceptual illustration of magnetic reconnection and plasma turbulence" height="292" loading="lazy" src="assets/images/themes/plasma.webp" width="836"/>
+</figure>
+<div class="research-copy">
+<h2>
        Plasma kinetics, turbulence and numerical methods
       </h2>
-      <p>
-       My foundations are in multiscale plasma physics: particle-in-cell and Vlasov methods, wave&ndash;particle interactions, turbulence, reconnection and kinetic&ndash;fluid modelling. These questions increasingly connect with data-assisted reductions and learned closure models.
-      </p>
-      <a href="publications.html">
-       Publications &nearrow;
+<p>I have developed numerical and theoretical approaches to kinetic plasma dynamics, including Fourier–Hermite spectral methods, Vlasov models, velocity-space discretisation and diagnostics of turbulent energy transfer and magnetic reconnection.</p>
+<a href="publications.html">
+       Publications ↗
       </a>
+</div>
+</article>
+<article id="reanalysis">
+<div class="kicker">
+      05 · HELIOPHYSICS DATA &amp; MODELS
      </div>
-    </article>
-    <article id="reanalysis">
-     <div class="kicker">
-      05 &middot; HELIOPHYSICS DATA &amp; MODELS
-     </div>
-     <figure class="research-figure">
-      <img alt="Conceptual illustration of retrospective reconstruction from multi-source observations" height="309" loading="lazy" src="assets/images/themes/reanalysis.webp" width="1672"/>
-     </figure>
-     <div class="research-copy">
-      <h2>
+<figure class="research-figure">
+<img alt="Conceptual illustration of retrospective reconstruction from multi-source observations" height="309" loading="lazy" src="assets/images/themes/reanalysis.webp" width="1672"/>
+</figure>
+<div class="research-copy">
+<h2>
        Space-weather reanalysis
       </h2>
-      <p>
-       Reanalysis combines historical observations with physical and data-driven models to build a consistent reconstruction of the evolving Sun&ndash;Earth system. My interest is in establishing such retrospective records as a foundation for physical discovery, benchmarking, uncertainty quantification and more reliable forecasting.
-      </p>
-      <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=lo4lPPQAAAAJ&amp;sortby=pubdate&amp;citation_for_view=lo4lPPQAAAAJ:Aul-kAQHnToC" rel="noopener noreferrer" target="_blank">
-       Related research publication &nearrow;
-      </a>
-     </div>
-    </article>
-   </section>
-   <section class="section tint" id="current-work">
-    <div class="wrap">
-     <div class="eyebrow">
+<p>The Neural Density Model (2026) reconstructs three-dimensional thermospheric mass density from tracked space-debris orbits, using a differentiable drag model and publicly available observations for 2003–2026.</p>
+<a href="https://arxiv.org/abs/2611.02103" rel="noopener noreferrer" target="_blank">Read the Neural Density Model preprint ↗</a>
+</div>
+</article>
+</section>
+<section class="section tint" id="current-work">
+<div class="wrap">
+<div class="eyebrow">
       CURRENT WORK
      </div>
-     <h2>
-      Selected investigations.
-     </h2>
-     <p class="intro-wide">
-      These are specific research efforts and technical problems, distinct from the broader methodological themes above. Funding histories and award roles are listed separately under Grants.
-     </p>
-     <div class="project-grid">
-      <article class="project" id="inverse">
-       <span class="tag">
-        Scientific ML &middot; Inverse problems
+<h2>Selected projects</h2>
+<div class="project-grid">
+<article class="project" id="inverse">
+<span class="tag">
+        Scientific ML · Inverse problems
        </span>
-       <h2>
+<h2>
         Solar-wind inverse problem
        </h2>
-       <p>
+<p>
         Inferring near-Sun boundary conditions from spacecraft measurements by differentiating through numerical heliospheric models, with neural networks linking remote solar observations to the inferred physical quantities.
        </p>
-       <a href="solar-wind-inverse.html">
-        Methods, code and results &nearrow;
+<a href="solar-wind-inverse.html">
+        Methods, code and results ↗
        </a>
-      </article>
-      <article class="project">
-       <span class="tag">
-        Reliability &middot; Rare events
+</article>
+<article class="project">
+<span class="tag">
+        Reliability · Rare events
        </span>
-       <h2>
+<h2>
         PARIS and uncertainty-aware forecasting
        </h2>
-       <p>
+<p>
         Learning from underrepresented outcomes using the PARIS pruning framework; developing and evaluating uncertainty estimates for deterministic predictions, including extremes.
        </p>
-       <a href="https://arxiv.org/abs/2512.06950">
-        PARIS preprint &nearrow;
+<a href="https://arxiv.org/abs/2512.06950">
+        PARIS preprint ↗
        </a>
-      </article>
-      <article class="project">
-       <span class="tag">
-        Plasma physics &middot; Closure
+</article>
+<article class="project">
+<span class="tag">
+        Plasma physics · Closure
        </span>
-       <h2>
+<h2>
         Learning plasma closure relationships
        </h2>
-       <p>
+<p>
         Exploring data-driven and physics-informed closures to connect kinetic plasma dynamics with more tractable fluid descriptions.
        </p>
-       <a href="https://arxiv.org/abs/2511.22486">
-        Review preprint &nearrow;
+<a href="https://arxiv.org/abs/2511.22486">
+        Review preprint ↗
        </a>
-      </article>
-      <article class="project">
-       <span class="tag">
-        Heliophysics &middot; Forecasting
+</article>
+<article class="project">
+<span class="tag">
+        Heliophysics · Forecasting
        </span>
-       <h2>
+<h2>
         Operationally relevant space-weather ML
        </h2>
-       <p>
+<p>
         Forecast evaluation and novel predictive methods for solar wind, geomagnetic activity and extreme events, including work with collaborators across academia and forecasting organisations.
        </p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section class="section perspectives-research" id="ai-perspectives">
-    <div class="wrap">
-     <div class="eyebrow">
+</article>
+</div>
+</div>
+</section>
+<section class="section perspectives-research" id="ai-perspectives">
+<div class="wrap">
+<div class="eyebrow">
       PERSPECTIVES ON AI IN SCIENTIFIC RESEARCH
      </div>
-     <h2>
-      How AI changes the practice of science.
+<h2>
+      How AI changes the practice of science
      </h2>
-     <p>
-      Beyond developing machine-learning methods for physical systems, I am interested in how AI is changing scientific work itself. In a recent
-      <em>
-       Eos
-      </em>
-      article coauthored with Jacob Bortnik, we discuss seven practical ways researchers can use large language models across their workflows, together with their limitations and the importance of independent verification.
-     </p>
-     <a class="text-link" href="https://eos.org/opinions/seven-ways-to-use-llms-in-the-earth-and-space-sciences" rel="noopener noreferrer" target="_blank">
-      Seven Ways to Use LLMs in the Earth and Space Sciences (Eos, 2026) &nearrow;
+<p>In a 2026 Eos article with Jacob Bortnik, we examine seven uses of large language models in scientific research and the importance of checking their outputs.</p>
+<a class="text-link" href="https://eos.org/opinions/seven-ways-to-use-llms-in-the-earth-and-space-sciences" rel="noopener noreferrer" target="_blank">
+      Seven Ways to Use LLMs in the Earth and Space Sciences (Eos, 2026) ↗
      </a>
-    </div>
-   </section>
-  </main>
-  <footer class="footer">
-   <div class="wrap footer-grid">
-    <div>
-     <strong>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap footer-grid">
+<div>
+<strong>
       Enrico Camporeale
      </strong>
-     <p>
+<p>
       Queen Mary University of London
       <br/>
-      Machine learning &middot; Space physics &middot; Computational science
+      Machine learning · Space physics · Computational science
      </p>
-    </div>
-    <div>
-     <a href="mailto:enrico.camporeale@qmul.ac.uk">
+</div>
+<div>
+<a href="mailto:enrico.camporeale@qmul.ac.uk">
       Email
      </a>
-     <a href="https://orcid.org/0000-0002-7862-6383">
+<a href="https://orcid.org/0000-0002-7862-6383">
       ORCID
      </a>
-     <a href="https://scholar.google.com/citations?user=lo4lPPQAAAAJ">
+<a href="https://scholar.google.com/citations?user=lo4lPPQAAAAJ">
       Google Scholar
      </a>
-     <a href="https://github.com/ecamporeale">
+<a href="https://github.com/ecamporeale">
       GitHub
      </a>
-    </div>
-    <div>
-     <small>
-      &copy;
-      <span id="year">
-       2026
-      </span>
-      Enrico Camporeale. Hosted on GitHub Pages.
-     </small>
-     <br/>
-     <small>
-      Last major redesign: November 2026.
-     </small>
-    </div>
-   </div>
-  </footer>
-  <script defer="" src="assets/site.js">
-  </script>
- </body>
+</div>
+<div>
+<br/>
+</div>
+</div>
+</footer>
+<script defer="" src="assets/site.js">
+</script>
+</body>
 </html>
-

@@ -13,10 +13,6 @@
     "pdf_url": "https://arxiv.org/pdf/2611.02103",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": "An open three-dimensional thermospheric density reanalysis derived from tracking observations of space debris.",
-    "abstract_status": "editorial_summary",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale · 2026 · arXiv preprint arXiv:2611.02103"
   },
   {
@@ -33,10 +29,6 @@
     "pdf_url": "https://arxiv.org/pdf/2611.01310",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": "A differentiable heliospheric transport model reconstructs solar-wind inner-boundary conditions from solar imagery and in-situ measurements.",
-    "abstract_status": "editorial_summary",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, A. Hu, P. Mayank, T. E. Berger · 2026 · arXiv preprint arXiv:2611.01310"
   },
   {
@@ -53,10 +45,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": "A practical perspective on how large language models can help scientists with coding, writing, calculations, literature searches, learning, data analysis and formalising scientific reasoning, while retaining rigorous human verification.",
-    "abstract_status": "editorial_summary_verified_against_eos",
-    "figure_status": "not_applicable_editorial",
     "display_meta": "Enrico Camporeale, Jacob Bortnik · 2026 · Eos, 107 (20 November 2026)"
   },
   {
@@ -73,10 +61,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "S. Burles, E. Camporeale · 2026 · Journal of Plasma Physics, 92(4), E100"
   },
   {
@@ -93,10 +77,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "M. Lacal, E. Camporeale, M. Piersanti, G. Consolini · 2026 · Geophysical Research Letters, 53(7), e2025GL121605"
   },
   {
@@ -113,10 +93,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "I. R. Santos et al., including E. Camporeale · 2026 · Geophysical Research Letters, 53(16), e2026GL125704"
   },
   {
@@ -133,10 +109,6 @@
     "pdf_url": "https://arxiv.org/pdf/2604.08755",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "arxiv_id": "2604.08755",
     "display_meta": "Bandy, R., Camporeale, E., Hu, A., Berger, T., & Morrison, R · 2026 · arXiv preprint arXiv:2604.08755"
   },
@@ -144,23 +116,19 @@
     "id": "journal-2026-siren",
     "year": 2026,
     "title": "Finding Novel Precursors for Solar Wind Stream Interaction Regions With Interpretable Deep Learning",
-    "authors": "P. Mayank, Yogesh, E. Camporeale, D. Chakrabarty, L. K. Jian, G. G. Howes, et al.",
+    "authors": "P. Mayank, Yogesh, E. Camporeale, D. Chakrabarty, L. K. Jian, G. G. Howes, T. E. Berger",
     "type": "journal",
     "venue": "Space Weather, 24(10), e2026SW005141",
     "citation": "Mayank, P., Yogesh, Camporeale, E., Chakrabarty, D., Jian, L. K., Howes, G. G., et al. (2026), Finding Novel Precursors for Solar Wind Stream Interaction Regions With Interpretable Deep Learning, Space Weather, 24(10), e2026SW005141. https://doi.org/10.1029/2026SW005141",
     "source_number": 6,
     "doi": "10.1029/2026SW005141",
-    "url": "https://doi.org/10.1029/2026SW005141",
+    "url": null,
     "pdf_url": "https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2026SW005141",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": "An interpretable Transformer model identifies solar-wind stream interaction regions and reveals the observational features contributing to its predictions.",
-    "abstract_status": "editorial_summary_based_on_publisher",
-    "figure_status": "awaiting_actual_paper_figure",
     "arxiv_id": "2606.12661",
     "related_published_work": "journal-68",
-    "display_meta": "P. Mayank, Yogesh, E. Camporeale, D. Chakrabarty, L. K. Jian, G. G. Howes, et al · 2026 · Space Weather, 24(10), e2026SW005141"
+    "display_meta": "P. Mayank, Yogesh, E. Camporeale, D. Chakrabarty, L. K. Jian, G. G. Howes, T. E. Berger · 2026 · Space Weather, 24(10), e2026SW005141"
   },
   {
     "id": "journal-68",
@@ -168,7 +136,7 @@
     "title": "Neural Enhancement of the Traditional Wang–Sheeley–Arge Solar Wind Relation",
     "authors": "Mayank, P., Camporeale, E., Shrivastav, A. K., Berger, T. E., & Arge, C. N",
     "type": "journal",
-    "venue": "",
+    "venue": "The Astrophysical Journal Letters, 994(1), L5",
     "citation": "Mayank, P., Camporeale, E., Shrivastav, A. K., Berger, T. E., & Arge, C. N. (2025). Neural Enhancement of the Traditional Wang–Sheeley–Arge Solar Wind Relation. The Astrophysical Journal Letters, 994(1), L5. https://iopscience.iop.org/article/10.3847/2041-8213/ae1735/meta",
     "source_number": 68,
     "doi": "10.3847/2041-8213/ae1735",
@@ -176,10 +144,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Mayank, P., Camporeale, E., Shrivastav, A. K., Berger, T. E., & Arge, C. N · 2025 · The Astrophysical Journal Letters, 994(1), L5"
   },
   {
@@ -196,10 +160,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, T. E. Berger · 2025 · Space Weather, 23(10), e2025SW004546"
   },
   {
@@ -216,10 +176,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "R. Foldes, R. Marino, S. S. Cerri, E. Camporeale · 2025 · Physical Review Fluids, 10(4), 043803"
   },
   {
@@ -228,7 +184,7 @@
     "title": "The First 18 Months of JGR: MLC",
     "authors": "E. Camporeale, R. Marino et al.",
     "type": "outreach",
-    "venue": "JGR: Machine Learning and Computation",
+    "venue": "Journal of Geophysical Research: Machine Learning and Computation, 2(2), e2025JH000797",
     "citation": "Camporeale, E., Marino, R., Rundle, J., Folini, D., Chen, Y., Lucas, D. D., ... & Wentzcovitch, R. (2025). The first 18 months of JGR: MLC. Journal of Geophysical Research: Machine Learning and Computation, 2(2), e2025JH000797. https://doi.org/10.1029/2025JH000797",
     "source_number": 9,
     "doi": "10.1029/2025JH000797",
@@ -236,11 +192,7 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
-    "display_meta": "E. Camporeale, R. Marino et al · 2025 · JGR: Machine Learning and Computation"
+    "display_meta": "E. Camporeale, R. Marino et al. · 2025 · Journal of Geophysical Research: Machine Learning and Computation, 2(2), e2025JH000797"
   },
   {
     "id": "preprint-05",
@@ -256,10 +208,6 @@
     "pdf_url": "https://arxiv.org/pdf/2512.06950",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "arxiv_id": "2512.06950",
     "display_meta": "Camporeale, E · 2025 · arXiv preprint arXiv:2512.06950"
   },
@@ -277,10 +225,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "A. Hu, E. Camporeale, G. Lucas, T. Berger · 2024 · JGR: Machine Learning and Computation"
   },
   {
@@ -297,10 +241,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "R. Foldes, S. S. Cerri, R. Marino, E. Camporeale · 2024 · Physical Review E, 110(5), 055207"
   },
   {
@@ -317,10 +257,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Masson, A., Fung, S. F., Camporeale, E., Kuznetsova, M. M., Poedts, S., Barnum, J., ... & Cecconi, B · 2024 · Advances in Space Research"
   },
   {
@@ -337,10 +273,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Georgoulis, M. K., Yardley, S. L., Guerra, J. A., Murray, S. A., Ahmadzadeh, A., Anastasiadis, A., ... & Zhukov, A. N · 2024 · Advances in Space Research"
   },
   {
@@ -357,10 +289,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Foldes, R., Camporeale, E., & Marino, R · 2024 · Physics of Fluids, 36(2)"
   },
   {
@@ -377,10 +305,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Chierichini, S., Francisco, G., Mugatwala, R., Foldes, R., Camporeale, E., De Gasperis, G., ... & Erdelyi, R · 2024 · Journal of Space Weather and Space Climate, 14, 1"
   },
   {
@@ -397,10 +321,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Mugatwala, R., Chierichini, S., Francisco, G., Napoletano, G., Foldes, R., Giovannelli, L., ... & Del Moro, D · 2024 · Journal of Space Weather and Space Climate, 14, 6"
   },
   {
@@ -417,10 +337,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Camporeale, E., Marino, R., & Editorial Board · 2024 · Journal of Geophysical Research: Machine Learning and Computation, 1(1), e2024JH000184"
   },
   {
@@ -437,10 +353,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale · 2023 · in Artificial Intelligence for Space: AI4SPACE Trends, Applications, and Perspectives (eds. Madi, Sokolava) ISBN 9781032432441"
   },
   {
@@ -457,10 +369,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "O. Issan, P. Riley, E. Camporeale, B. Kramer · 2023 · Space Weather, 21(9), e2023SW003555"
   },
   {
@@ -477,10 +385,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Hu, A., Camporeale, E., & Swiger, B · 2023"
   },
   {
@@ -497,10 +401,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Alielden, K., Camporeale, E., Korsós, M. B., & Taroyan, Y · 2023 · Space Weather, 21(3), e2022SW003326"
   },
   {
@@ -517,10 +417,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Hua, M., Bortnik, J., Kellerman, A. C., Camporeale, E., & Ma, Q · 2023 · Space Weather, 21(3), e2022SW003234"
   },
   {
@@ -537,10 +433,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Chen, Y., Maloney, S., Camporeale, E., Huang, X., & Zhou, Z · 2023 · Frontiers in Astronomy and Space Sciences, 10, 1121615"
   },
   {
@@ -557,10 +449,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Camporeale, E., Wilkie, G. J., Drozdov, A., & Bortnik, J · 2022"
   },
   {
@@ -577,10 +465,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "G. Kluth, J.-F. Ripoll, S. Has, A. Fischer, M. Mougeot and E. Camporeale · 2022 · Frontiers in Physics"
   },
   {
@@ -597,10 +481,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "D. Iong, Y. Chen, G. Toth, S. Zou, T. Pulkkinen, J. Ren, E. Camporeale, T. Gombosi · 2022 · Space Weather, 20 (8), e2021SW002928"
   },
   {
@@ -617,10 +497,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "A. Hu, E. Camporeale, C. Shneider, Tiwari, A · 2022 · Space Weather, e2022SW003064"
   },
   {
@@ -637,10 +513,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "M. Hua, J. Bortnik, A. Kellerman, E. Camporeale, Q. Ma · 2022 · Space Weather 20 (8), e2022SW003051"
   },
   {
@@ -657,10 +529,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "G. Napoletano, R. Foldes, F. Berrilli, E. Camporeale, at al · 2022 · Space Weather"
   },
   {
@@ -677,10 +545,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Camporeale, E., V. Delouille, T. Berger, and S. Murray · 2022 · Eos, 103"
   },
   {
@@ -697,10 +561,6 @@
     "pdf_url": "https://arxiv.org/pdf/2212.13325",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "arxiv_id": "2212.13325",
     "display_meta": "R. M. McGranaghan, B. Thompson, E. Camporeale, et al · 2022 · arXiv:2212.13325"
   },
@@ -718,10 +578,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "F. Feraco, R. Marino, L. Primavera, A. Pumir, P. Mininni, D. Rosenberg, A. Pouquet, R. Foldes, E. Lévêque, E. Camporeale, et al · 2021 · Europhysics Letters, 135, 14001"
   },
   {
@@ -738,10 +594,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Camporeale, E., & Carè, A · 2021 · International Journal for Uncertainty Quantification, 11(4)"
   },
   {
@@ -758,10 +610,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "McGranaghan, R. M., Ziegler, J., Bloch, T., Hatch, S., Camporeale, E., Lynch, K., ... & Skone, S · 2021 · Space Weather, e2020SW002684"
   },
   {
@@ -778,10 +626,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Bortnik, J., E. Camporeale · 2021 · Eos, 102"
   },
   {
@@ -798,10 +642,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "R. McGranaghan, E. Camporeale, M. Georgoulis, A. Anastasiadis · 2021 · Journal of Space Weather and Space Climate, 11, 50"
   },
   {
@@ -818,10 +658,6 @@
     "pdf_url": "https://arxiv.org/pdf/2107.14322",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "arxiv_id": "2107.14322",
     "display_meta": "Camporeale, E., Wilkie, G., Drozdov, A., Bortnik, J · 2021 · arXiv:2107.14322"
   },
@@ -839,10 +675,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Hu, A., Sisti, M., Finelli, F., Califano, F., Dargent, J., Faganello, M., E. Camporeale & Teunissen, J · 2020 · The Astrophysical Journal, 900(1), 86"
   },
   {
@@ -859,10 +691,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "S. S. Cerri, E. Camporeale · 2020 · Physics of Plasmas, 27 082102"
   },
   {
@@ -879,10 +707,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, Cash, M. D., Singer, H. J., Balch, C. C., Huang, Z., & Toth, G · 2020 · Journal of Geophysical Research, 125, e2019JA027684"
   },
   {
@@ -899,10 +723,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "R. Sharma, M. Chandorkar, I. Zhelavskaya, Y. Shprits, A. Drozdov, E. Camporeale · 2020 · Journal of Geophysical Research, 125 e2019JA027618"
   },
   {
@@ -919,10 +739,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "M. Chandorkar, Furtlehner, C., Poduval, B., Camporeale, E., & Sebag M · 2020 · ICLR 2020"
   },
   {
@@ -939,10 +755,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale & Scientific Organizing Committee of ML -Helio · 2020"
   },
   {
@@ -959,10 +771,6 @@
     "pdf_url": "https://arxiv.org/pdf/2006.12224",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "arxiv_id": "2006.12224",
     "display_meta": "G. Nita, M. Georgoulis, I. Kitiashvili, V. Sadykov, E. Camporeale, et al · 2020 · arXiv:2006.12224"
   },
@@ -980,10 +788,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Pezzi, O., Cozzani, G., Califano, F., Valentini, F., Guarrasi, M., Camporeale, E., & Veltri, P · 2019 · Journal of Plasma Physics, 85,5"
   },
   {
@@ -1000,10 +804,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": "A comprehensive review of machine learning in space-weather nowcasting and forecasting, discussing validation, uncertainty quantification and integration with physical modelling.",
-    "abstract_status": "editorial_summary_based_on_review",
-    "figure_status": "awaiting_actual_paper_figure",
     "featured": true,
     "display_meta": "Enrico Camporeale · 2019 · Reviews of Geophysics, Grand Challenges in the Earth and Space Sciences"
   },
@@ -1021,10 +821,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Camporeale, E., Chu, X., Agapitov, O. V., & Bortnik, J · 2019 · Space Weather, 17(3), 455-475"
   },
   {
@@ -1041,10 +837,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "Pezzi, O., Valentini, F., Servidio, S., Camporeale, E., & Veltri, P · 2019 · Plasma Physics and Controlled Fusion, 61(5), 054005"
   },
   {
@@ -1062,9 +854,6 @@
     "local_pdf": null,
     "figure": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/9780128117880.jpg",
     "figure_caption": "Cover of Machine Learning Techniques for Space Weather, Elsevier (2018)",
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "publisher_cover",
     "display_meta": "E. Camporeale, S. Wing, J. Johnson (editors) · 2018 · Elsevier, ISBN 978-0-12-811788-0"
   },
   {
@@ -1081,10 +870,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "A. Carè and E. Camporeale · 2018 · in Machine Learning Techniques for Space Weather (eds. Camporeale, Wing, Johnson)"
   },
   {
@@ -1101,10 +886,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "S. Wing, J. Johnson, E. Camporeale, and G. Reeves · 2018 · in Machine Learning Techniques for Space Weather (eds. Camporeale, Wing, Johnson)"
   },
   {
@@ -1121,10 +902,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "M. Chandorkar and E. Camporeale · 2018 · in Machine Learning Techniques for Space Weather (eds. Camporeale, Wing, Johnson)"
   },
   {
@@ -1141,10 +918,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "M. Gruet, M. Chandorkar, A. Sicard, E. Camporeale · 2018 · Space Weather, 16, 11 (1882-1896)"
   },
   {
@@ -1161,10 +934,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "J. Johnson, S. Wing, E. Camporeale · 2018 · Ann. Geophys., 36, 945-952, 2018"
   },
   {
@@ -1181,10 +950,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, L. Sorriso-Valvo, F. Califano, A. Retinò · 2018 · Physical Review Letters, 120, 125101"
   },
   {
@@ -1201,10 +966,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, S. Wing, J. Johnson, C. Jackman, R. McGranaghan · 2018 · Space Weather"
   },
   {
@@ -1221,10 +982,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, S. Wing, J. Johnson · 2018 · Eos, 99"
   },
   {
@@ -1241,10 +998,6 @@
     "pdf_url": "https://arxiv.org/pdf/1803.04475",
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "arxiv_id": "1803.04475",
     "display_meta": "E. Camporeale · 2018 · arXiv:1803.04475"
   },
@@ -1262,10 +1015,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "S. Wing, J. Johnson, E. Camporeale · 2017 · Dawn-Dusk Asymmetries in Planetary Plasma Environments"
   },
   {
@@ -1282,10 +1031,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, A. Carè, J. Borovsky · 2017 · J. Geophys. Res. 122, 10,910–10,920"
   },
   {
@@ -1302,10 +1047,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "M. Chandorkar, E. Camporeale, S. Wing · 2017 · Space Weather, 15, 1004"
   },
   {
@@ -1322,10 +1063,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, A. Agnihotri, C. Rutjes · 2017 · International Journal for Uncertainty Quantification, 7(4)"
   },
   {
@@ -1342,10 +1079,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale and C. Tronci · 2017 · Journal of Plasma Physics, 83"
   },
   {
@@ -1362,10 +1095,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale and D. Burgess · 2017 · Journal of Plasma Physics, 83"
   },
   {
@@ -1382,10 +1111,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, Y. Shprits, M. Chandorkar, A. Drozdov, S. Wing · 2016 · Space Weather, 14"
   },
   {
@@ -1402,10 +1127,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "S. Wing, J. Johnson, E. Camporeale, and G. Reeves · 2016 · J. Geophys. Res., 121"
   },
   {
@@ -1422,10 +1143,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "A. Vaivads, A. Retinò, J. Soucek, Y. V. Khotyaintsev, F. Valentini, C. P. Escoubet, O. Alexandrova, M. André, S. D. Bale, M. A. Balikhin, D. Burgess, E. Camporeale, et al · 2016 · Journal of Plasma Physics, 82"
   },
   {
@@ -1442,10 +1159,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "O. Pezzi, E. Camporeale, F. Valentini · 2016 · Phys. Plasmas. 23, 022103 – Featured article in the February 2016 Issue"
   },
   {
@@ -1462,10 +1175,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, G.L. Delzanno, B.K Bergen, J.D. Moulton · 2016 · Computer Physics Communications, 198, 47"
   },
   {
@@ -1482,10 +1191,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale and G. Zimbardo · 2015 · Phys. Plasmas 22, 092104"
   },
   {
@@ -1502,10 +1207,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale · 2015 · Geophysical Research Letters, 42, 3114–3121"
   },
   {
@@ -1522,10 +1223,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "C. Tronci and E. Camporeale · 2015 · Phys. Plasmas., 22, 020704"
   },
   {
@@ -1542,10 +1239,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, E. Hogan, E. MacDonald · 2015 · Plasma Sources Science and Technology, 24, 025014"
   },
   {
@@ -1562,10 +1255,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "C. T. Haynes, D. Burgess, E. Camporeale, and T. Sundberg · 2015 · Phys. Plasmas 22, 012309"
   },
   {
@@ -1582,10 +1271,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "C. L. Vasconez, F. Valentini, E. Camporeale, and P. Veltri · 2014 · Phys. Plasmas, 21(11), 112107"
   },
   {
@@ -1602,10 +1287,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "C. Tronci, E. Tassi, E. Camporeale, and P. J. Morrison · 2014 · Plasma Physics and Controlled Fusion, 56, 095008"
   },
   {
@@ -1622,10 +1303,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "C. Haynes, D. Burgess, E. Camporeale · 2014 · Astrophys. J., 783, 38"
   },
   {
@@ -1642,10 +1319,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "G. L. Delzanno, E. Camporeale, J. D. Moulton, J. E. Borovsky, E. A. MacDonald, and M.F. Thomsen · 2013 · IEEE Transactions on Plasma Science, 41(12)"
   },
   {
@@ -1662,10 +1335,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "W. Tu, G. S. Cunningham, Y. Chen, M. G. Henderson, E. Camporeale, and G. D. Reeves · 2013 · J. Geophys. Res., 118, 10, 6197-6211"
   },
   {
@@ -1682,10 +1351,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, S. Zaharia, G.L. Delzanno, J. Koller · 2013 · J. Geophys. Res., 118, 6, 3463-3475"
   },
   {
@@ -1702,10 +1367,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, S. Zaharia, G. L. Delzanno, J. Koller · 2013 · J. Geophys. Res., 118, 6, 3476-3484"
   },
   {
@@ -1722,10 +1383,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "G. L. Delzanno, E. Camporeale · 2013 · Journal of Computational Physics, 253, 259–277"
   },
   {
@@ -1742,10 +1399,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "D. Welling, J. Koller, and E. Camporeale · 2012 · Geoscientific Model Development, 5, 277–287"
   },
   {
@@ -1762,10 +1415,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, G. L. Delzanno, P. Colestock · 2012 · J. Geophys. Res., 117, A10315"
   },
   {
@@ -1782,10 +1431,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale · 2012 · Space Science Reviews, 172, 397–409"
   },
   {
@@ -1802,10 +1447,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale and D. Burgess · 2011 · Astrophys. J., 730, 114"
   },
   {
@@ -1822,10 +1463,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, T. Passot, and D. Burgess · 2010 · Astrophys. J., 715, 260"
   },
   {
@@ -1842,10 +1479,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale and D. Burgess · 2010 · Astrophys. J., 710, 1848-1856"
   },
   {
@@ -1862,10 +1495,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "S. Markidis, E. Camporeale, D. Burgess, Rizwan-uddin, G. Lapenta · 2009 · Numerical Modeling of Space Plasma Flows: ASTRONUM 2008"
   },
   {
@@ -1882,10 +1511,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, D. Burgess and T. Passot · 2009 · Phys. Plasmas. 16, 030703"
   },
   {
@@ -1902,10 +1527,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale and D. Burgess · 2008 · J. Geophys. Res., 113, A0710"
   },
   {
@@ -1922,10 +1543,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale, G.L. Delzanno, G. Lapenta, W. Daughton · 2006 · Phys. Plasmas 13, 092110"
   },
   {
@@ -1942,10 +1559,6 @@
     "pdf_url": null,
     "local_pdf": null,
     "figure": null,
-    "figure_caption": null,
-    "abstract_short": null,
-    "abstract_status": "not_verified",
-    "figure_status": "awaiting_actual_paper_figure",
     "display_meta": "E. Camporeale and G. Lapenta · 2005 · J. Geophys. Res., 110, A07206"
   }
 ]
